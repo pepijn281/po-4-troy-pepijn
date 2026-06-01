@@ -1,5 +1,2 @@
-def main():
-    print("Hello, World!")
-
-if __name__ == "__main__":
-    main()
+for i in range(0, 31, 3):
+    print(i)
