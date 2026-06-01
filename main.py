@@ -1,7 +1,9 @@
-tafel = input("Welke tafel wil je zien?")
-for i in range(1,31,tafel)
-if getal > 10:
+tafel = int(input("Welke tafel wil je zien? "))
+
+if tafel > 10:
     print("Dit getal is groter dan 10")
-if getal < 1:
+elif tafel < 1:
     print("Dit getal is kleiner dan 1")
-print(i)
+
+for i in range(1, 31):
+    print(i, "x", tafel, "=", i * tafel)
